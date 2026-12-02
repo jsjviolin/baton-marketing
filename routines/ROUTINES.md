@@ -1,8 +1,8 @@
 # Baton 클라우드 루틴 (설계안, 아직 만들지 않음)
 
-활성화 조건: (1) Windsor.ai 에 @baton.marketing 인스타 연결 → 계정 ID 확보, (2) jsjviolin/baton-marketing 저장소 생성,
-(3) 클라우드에서 jsjviolin 저장소 접근 가능(지금은 Menuhaensemble 만 연결됨).
-`<BATON_IG_ID>` 는 연결 후 채운다. 큐 시트: 12DkuN5zlwqrzqNzo_goKU0S9wo-SZu1ZT5NtxxcUm5M (A ID · B 게시일시 · C 형식 · D 기둥 · E 제목 · F 캡션 · G 미디어 · H 공개URL · I 상태 · J 승인시각 · K media_id · L 메모)
+활성화 조건: (1) Windsor 연결 완료, (2) 저장소 생성 완료(비공개 → raw URL 을 쓰려면 공개 필요),
+(3) 클라우드 jsjviolin 연결 완료(2026-12-02 확인). 남은 것: 저장소 공개, 루틴 생성 승인.
+@baton.marketing 계정 ID: 17841479858632822 (2026-12-02 Windsor 연결). 큐 시트: 12DkuN5zlwqrzqNzo_goKU0S9wo-SZu1ZT5NtxxcUm5M (A ID · B 게시일시 · C 형식 · D 기둥 · E 제목 · F 캡션 · G 미디어 · H 공개URL · I 상태 · J 승인시각 · K media_id · L 메모)
 
 | 루틴 | 시각(뉴욕) | 모델 | 하는 일 |
 |---|---|---|---|
@@ -25,7 +25,7 @@
 ## 2. Baton 게시 담당 (매일 10·13·20시)
 메누하 게시 담당(trig_01RkcUDjx6DhbrZ5SMTDNZJE)과 같은 절차. 차이점만:
 - 저장소 jsjviolin/baton-marketing, B=https://raw.githubusercontent.com/jsjviolin/baton-marketing/$C
-- 큐 시트 12DkuN5zlwqrzqNzo_goKU0S9wo-SZu1ZT5NtxxcUm5M, 계정 <BATON_IG_ID>
+- 큐 시트 12DkuN5zlwqrzqNzo_goKU0S9wo-SZu1ZT5NtxxcUm5M, 계정 17841479858632822
 - 대상: manifest dispatch:true + post_at 이 지금 기준 60분 전~10분 뒤 + 시트 I열 "승인". (시트가 "승인"이 아니면 건너뜀)
 - 미디어 sha256, caption_sha256 모두 일치해야 함. 하나라도 다르면 게시 안 하고 "게시 실패".
 - 액션: create_carousel_post(이미지만 image_urls, 영상 섞이면 items), create_image_post, create_video_post(릴스, video_url+caption, share_to_feed true), create_story.
@@ -33,7 +33,7 @@
 - 성공: H 공개 URL, I "게시됨", K media id, PushNotification "Baton 게시 완료: <제목>". 실패: 재시도 없이 I "게시 실패", L 이유, 알림.
 
 ## 3. Baton 댓글·DM 답장 초안 (매일 11·19시)
-Windsor get_data(instagram, <BATON_IG_ID>) 로 최근 24시간 댓글·DM 을 읽고, 답장 초안만 Drive `08_Baton Marketing/03_기획/답장 초안_<날짜>` 문서에 정리한다.
+Windsor get_data(instagram, 17841479858632822) 로 최근 24시간 댓글·DM 을 읽고, 답장 초안만 Drive `08_Baton Marketing/03_기획/답장 초안_<날짜>` 문서에 정리한다.
 문의 DM(가격·상담)은 맨 위에 "문의"로 표시. 보내지 않는다. 요셉 님이 채팅에서 승인한 것만 세션에서 보낸다. 가격은 단체 문서 기준만, 할인·약속은 쓰지 않는다.
 
 ## 4. Baton 월간 리포트 (매월 1일 10시)
