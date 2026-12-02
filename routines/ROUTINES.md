@@ -1,4 +1,6 @@
-# Baton 클라우드 루틴 (설계안, 아직 만들지 않음)
+# Baton 클라우드 루틴 (2026-12-02 관제탑 세션에 생성·운영 중)
+
+생성됨: 게시 담당 trig_01Cnn52DmbYQLuhSWi3gfday(매일 10:06·13:06·20:06), 주간 준비 trig_01CeWmq1KekQxJmaGyzYUfde(월 9:23), 댓글 trig_01P1ZZDeuBV1WKfQUw6a5KRy(11:07·19:07), 월간 trig_01NPLw7hwndXzwfj9HWFsP1U(1일 10:07). 대상: 음악인 + 음악 단체.
 
 활성화 조건: (1) Windsor 연결 완료, (2) 저장소 생성 완료(비공개 → raw URL 을 쓰려면 공개 필요),
 (3) 클라우드 jsjviolin 연결 완료(2026-12-02 확인). 남은 것: 저장소 공개, 루틴 생성 승인.
