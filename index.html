@@ -1,226 +1,247 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Baton — 뉴욕 음악가 전문 릴스 & 성장 마케팅</title>
-<meta name="description" content="연주는 당신이, 그다음은 우리가. 지휘자가 직접 기획·편집하는 뉴욕 음악가 전문 릴스와 계정 성장 마케팅.">
-<meta property="og:title" content="Baton — You play. We take the baton.">
-<meta property="og:description" content="뉴욕 음악가 전문 릴스 기획·편집 & 계정 성장 마케팅">
+<title>Baton — Marketing that builds your music business</title>
+<meta name="description" content="You play. We build the business. Strategy, brand, content and growth for musicians, reaching English and Korean audiences.">
+<link rel="alternate" hreflang="ko" href="ko/">
+<link rel="alternate" hreflang="en" href="./">
+<meta property="og:title" content="Baton — You play. We build the business.">
+<meta property="og:description" content="Marketing that turns your music into a business. Strategy, brand, content and growth for NYC musicians.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
 <style>
-/* 확정 디자인: 시안 A 백스테이지 (2026-12-02) */
-:root{--pad:max(5vw,20px);--max:1200px;--r:22px}
-html{--bg:#0E0E10;--bg2:#17171B;--ink:#F4F2EC;--mute:#9B9AA3;--line:#2A2A31;--hi:#D7FF3A;--hi-ink:#0E0E10;--hi2:#FF6B3D;--disp:"Bricolage Grotesque",Pretendard Variable,sans-serif;--ser:"Instrument Serif",serif}
+/* Final design: Look A "Backstage" (2026-12-02). English, full-service marketing positioning. */
+:root{--pad:max(5vw,20px);--max:1200px;--r:22px;
+  --bg:#0E0E10;--bg2:#17171B;--ink:#F4F2EC;--mute:#9B9AA3;--line:#2A2A31;--hi:#D7FF3A;--hi-ink:#0E0E10;--hi2:#FF6B3D;
+  --disp:"Bricolage Grotesque","Instrument Sans",system-ui,sans-serif;--ser:"Instrument Serif",Georgia,serif;--body:"Instrument Sans",system-ui,sans-serif;
+  color-scheme:dark}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font:17px/1.6 "Pretendard Variable",Pretendard,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;transition:background .4s,color .4s}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
 a{color:inherit}
-.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-.en{font-family:var(--ser);font-style:italic;color:var(--mute);font-size:1.05em}
+.wrap{max-width:var(--max);margin:0 auto;padding-left:max(var(--pad),env(safe-area-inset-left,0px));padding-right:max(var(--pad),env(safe-area-inset-right,0px))}
 .eyebrow{font:700 13px/1 var(--disp);letter-spacing:.18em;text-transform:uppercase;color:var(--hi)}
-h2{font:800 clamp(34px,5.4vw,68px)/1.02 var(--disp);letter-spacing:-.03em;margin:14px 0 18px}
-h2 .ko{display:block;font-family:"Pretendard Variable";font-weight:800;font-size:.62em;letter-spacing:-.02em;margin-top:8px}
-section{padding:120px 0}
+h2{font:800 clamp(34px,5.4vw,68px)/1.02 var(--disp);letter-spacing:-.03em;margin:14px 0 18px;text-wrap:balance}
+h2 em{font-family:var(--ser);font-weight:400;font-style:italic;color:var(--hi);letter-spacing:-.01em}
+.sub-h{color:var(--mute);font-size:clamp(17px,1.5vw,19px);max-width:60ch}
+section{padding:110px 0}
 .btn{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);transition:transform .2s}
 .btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
 .btn.solid{background:var(--hi);color:var(--hi-ink);border-color:var(--hi)}
 
-/* nav */
-nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:800 26px/1 var(--disp);letter-spacing:-.04em}
 .logo svg{width:30px;height:30px}
 nav ul{display:flex;gap:28px;list-style:none;padding:0;font-size:15px}
 nav ul a{text-decoration:none;color:var(--mute)}nav ul a:hover{color:var(--ink)}
 nav .btn{padding:10px 18px;font-size:14px}
+.navr{display:flex;align-items:center;gap:16px}
+.lang{font-size:14px;color:var(--mute);text-decoration:none;border-bottom:1px solid var(--line)}
+.lang:hover{color:var(--ink)}
 @media(max-width:820px){nav ul{display:none}}
 
-/* hero */
 .hero{padding:90px 0 70px;position:relative}
 .hero h1{font:800 clamp(52px,10.5vw,150px)/.92 var(--disp);letter-spacing:-.045em}
 .hero h1 em{font-family:var(--ser);font-weight:400;font-style:italic;color:var(--hi);letter-spacing:-.02em}
-.hero .ko-head{font:800 clamp(24px,3.4vw,42px)/1.25 "Pretendard Variable";letter-spacing:-.03em;margin:34px 0 14px}
-.hero p.lead{color:var(--mute);max-width:52ch;font-size:clamp(17px,1.6vw,20px)}
+.hero p.lead{color:var(--mute);max-width:54ch;font-size:clamp(18px,1.7vw,22px);margin-top:34px}
+.hero p.lead b{color:var(--ink);font-weight:600}
 .hero .cta{display:flex;flex-wrap:wrap;gap:14px;margin-top:36px}
-.bubble{position:absolute;right:var(--pad);top:120px;background:var(--hi2);color:var(--bg);padding:14px 18px;border-radius:18px 18px 4px 18px;font-weight:700;font-size:15px;transform:rotate(4deg);max-width:230px;line-height:1.35}
+.bubble{position:absolute;right:var(--pad);top:120px;background:var(--hi2);color:var(--bg);padding:14px 18px;border-radius:18px 18px 4px 18px;font-weight:700;font-size:15px;transform:rotate(4deg);max-width:240px;line-height:1.35}
 @media(max-width:900px){.bubble{position:static;display:inline-block;margin-top:30px;transform:rotate(-2deg)}}
 .baton-line{position:absolute;right:6%;bottom:-40px;width:min(42vw,520px);opacity:.9;pointer-events:none}
 @media(max-width:900px){.baton-line{display:none}}
 
-/* marquee */
 .marq{border-block:1px solid var(--line);overflow:hidden;padding:18px 0;background:var(--bg2)}
 .marq div{display:flex;gap:42px;width:max-content;animation:roll 32s linear infinite;font:700 22px/1 var(--disp);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
 .marq span:nth-child(even){font-family:var(--ser);font-style:italic;text-transform:none;font-weight:400;color:var(--hi)}
 @keyframes roll{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.marq div{animation:none}}
 
-/* why */
-.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:50px}
+/* the shift: from posting to a business */
+.shift{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:stretch;margin-top:50px}
+.shift .col{border:1px solid var(--line);border-radius:var(--r);padding:32px}
+.shift .col.to{background:var(--hi);color:var(--hi-ink);border-color:var(--hi)}
+.shift h3{font:800 24px/1.1 var(--disp);letter-spacing:-.02em;margin-bottom:16px}
+.shift ul{list-style:none;padding:0;display:grid;gap:10px}
+.shift .from li{color:var(--mute)}
+.shift .arrow{align-self:center;font:400 64px/1 var(--ser);font-style:italic;color:var(--hi)}
+@media(max-width:820px){.shift{grid-template-columns:1fr}.shift .arrow{transform:rotate(90deg);justify-self:center}}
+
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:50px}
 .card{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:32px}
 .card .num{font:400 56px/1 var(--ser);font-style:italic;color:var(--hi)}
 .card h3{font-size:22px;letter-spacing:-.02em;margin:18px 0 8px}
 .card p{color:var(--mute);font-size:16px}
 
-/* work */
-.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
-@media(max-width:900px){.reels{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:900px){.phone .sub{font-size:21px}}
-.phone{aspect-ratio:9/16;border-radius:28px;position:relative;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;padding:22px;isolation:isolate}
-.phone::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g)}
-.phone .tag{position:absolute;top:18px;left:18px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.45);color:#fff;padding:6px 10px;border-radius:999px}
-.phone .sub{font:800 26px/1.15 "Pretendard Variable";color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.35);letter-spacing:-.03em}
-.phone .sub b{color:#D7FF3A}
-.phone .meta{color:rgba(255,255,255,.8);font-size:13px;margin-top:10px}
-.note{color:var(--mute);font-size:14px;margin-top:22px}
-
-/* services */
-.svc{display:grid;gap:0;margin-top:40px;border-top:1px solid var(--line)}
-.svc-row{display:grid;grid-template-columns:90px 1fr 1.3fr;gap:24px;padding:34px 0;border-bottom:1px solid var(--line);align-items:start}
+.svc{display:grid;margin-top:40px;border-top:1px solid var(--line)}
+.svc-row{display:grid;grid-template-columns:90px 1fr 1.4fr;gap:24px;padding:32px 0;border-bottom:1px solid var(--line);align-items:start}
 .svc-row .n{font:400 40px/1 var(--ser);font-style:italic;color:var(--hi)}
 .svc-row h3{font:800 clamp(24px,2.6vw,34px)/1.1 var(--disp);letter-spacing:-.03em}
-.svc-row h3 small{display:block;font:700 17px/1.4 "Pretendard Variable";margin-top:8px;letter-spacing:-.01em}
+.svc-row h3 small{display:block;font:500 16px/1.4 var(--body);color:var(--mute);margin-top:8px;letter-spacing:0}
 .svc-row p{color:var(--mute)}
 @media(max-width:760px){.svc-row{grid-template-columns:1fr;gap:10px}}
 
-/* process */
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:50px;counter-reset:s}
+.reels{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:50px}
+@media(max-width:900px){.reels{grid-template-columns:repeat(2,1fr)}}
+.phone{aspect-ratio:9/16;max-width:100%;border-radius:28px;position:relative;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column;justify-content:flex-end;padding:22px;isolation:isolate}
+.phone::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--g)}
+.phone .tag{position:absolute;top:18px;left:18px;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:rgba(0,0,0,.45);color:#fff;padding:6px 10px;border-radius:999px}
+.phone .sub{font:800 25px/1.12 var(--disp);color:#fff;text-shadow:0 2px 0 rgba(0,0,0,.55),0 0 18px rgba(0,0,0,.35);letter-spacing:-.03em}
+.phone .sub b{color:#D7FF3A}
+.phone .meta{color:rgba(255,255,255,.8);font-size:13px;margin-top:10px}
+@media(max-width:900px){.phone .sub{font-size:21px}}
+.note{color:var(--mute);font-size:14px;margin-top:22px}
+
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:50px}
 .step{padding:28px;border-radius:var(--r);border:1px dashed var(--line)}
 .step .term{font:400 34px/1 var(--ser);font-style:italic}
-.step .k{font-weight:800;margin:12px 0 6px;font-size:19px}
+.step .k{font-weight:700;margin:12px 0 6px;font-size:19px}
 .step p{color:var(--mute);font-size:15px}
 
-/* pricing */
 .price-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin-top:50px}
 .price{background:var(--bg2);border:1px solid var(--line);border-radius:var(--r);padding:34px;display:flex;flex-direction:column;gap:12px}
 .price.feat{background:var(--hi);color:var(--hi-ink);border-color:var(--hi)}
 .price.feat p,.price.feat li{color:inherit;opacity:.85}
-.price .amt{font:800 clamp(36px,4vw,52px)/1 var(--disp);letter-spacing:-.04em}
-.price .amt small{font:600 16px "Pretendard Variable";letter-spacing:0;opacity:.7}
+.price .amt{font:800 clamp(34px,3.6vw,46px)/1 var(--disp);letter-spacing:-.04em}
+.price .amt small{font:600 16px var(--body);letter-spacing:0;opacity:.7}
 .price ul{padding-left:18px;color:var(--mute);font-size:15px}
 .price h3{font-size:20px}
 
-/* faq */
 details{border-bottom:1px solid var(--line);padding:24px 0}
 summary{cursor:pointer;font-weight:700;font-size:19px;list-style:none;display:flex;justify-content:space-between;gap:20px}
 summary::after{content:"+";font:400 28px/1 var(--ser);color:var(--hi)}
 details[open] summary::after{content:"–"}
 details p{color:var(--mute);margin-top:12px;max-width:70ch}
 
-/* contact */
 .contact{text-align:center;padding:150px 0}
 .contact h2{font-size:clamp(46px,9vw,128px)}
 .contact p{color:var(--mute);margin:10px auto 36px;max-width:46ch}
 footer{border-top:1px solid var(--line);padding:30px 0 60px;color:var(--mute);font-size:14px}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
-
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
-  <a class="logo" href="#top" aria-label="Baton 홈">
-    <svg viewBox="0 0 32 32" aria-hidden="true"><line x1="6" y1="26" x2="27" y2="5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="7.6" cy="24.4" rx="3.6" ry="2.4" transform="rotate(-45 7.6 24.4)" fill="var(--hi)"/></svg>
+  <a class="logo" href="#top" aria-label="Baton home">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><line x1="6" y1="26" x2="27" y2="5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="7.6" cy="24.4" rx="3.6" ry="2.4" transform="rotate(-45 7.6 24.4)" fill="#D7FF3A"/></svg>
     Baton
   </a>
-  <ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#process">Process</a></li><li><a href="#pricing">Packages</a></li><li><a href="#faq">FAQ</a></li></ul>
-  <a class="btn solid" href="https://instagram.com/baton.marketing" target="_blank" rel="noopener">DM 문의</a>
+  <ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#process">Process</a></li><li><a href="#packages">Packages</a></li><li><a href="#faq">FAQ</a></li></ul>
+  <div class="navr"><a class="lang" href="ko/" hreflang="ko" lang="ko">한국어</a><a class="btn solid" href="https://instagram.com/baton.marketing" target="_blank" rel="noopener">DM us</a></div>
 </div></nav>
 
 <header class="hero" id="top"><div class="wrap">
-  <div class="eyebrow">Reels &amp; growth for NYC musicians</div>
-  <h1 style="margin-top:22px">You play.<br>We take <em>the baton.</em></h1>
-  <p class="ko-head">연주는 당신이, 그다음은 우리가.</p>
-  <p class="lead">뉴욕 음악가 전문 릴스 기획·편집과 계정 성장 마케팅. 지휘자가 직접 기획하고, 박자에 맞춰 자릅니다.</p>
+  <div class="eyebrow">Music business marketing · NYC</div>
+  <h1 style="margin-top:22px">You play.<br>We build <em>the business.</em></h1>
+  <p class="lead">Marketing that turns your music into a business. <b>Strategy, brand, content and growth</b> for musicians, in <b>English and Korean</b>, all in one plan, conducted by a musician.</p>
   <div class="cta">
-    <a class="btn solid" href="https://instagram.com/baton.marketing" target="_blank" rel="noopener">@baton.marketing 으로 DM</a>
-    <a class="btn" href="#work">작업 보기</a>
+    <a class="btn solid" href="https://instagram.com/baton.marketing" target="_blank" rel="noopener">DM @baton.marketing</a>
+    <a class="btn" href="#services">See how it works</a>
   </div>
-  <div class="bubble">편집점은 전부 박자 위에.<br>(지휘자라 못 참아요)</div>
-  <svg class="baton-line" viewBox="0 0 520 220" fill="none" aria-hidden="true"><path d="M10 200 C 120 40, 220 40, 270 120 S 420 210, 510 20" stroke="var(--hi)" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/><circle cx="510" cy="20" r="7" fill="var(--hi)"/></svg>
+  <div class="bubble">Every cut lands on the beat.<br>(Conductor here. Can't help it.)</div>
+  <svg class="baton-line" viewBox="0 0 520 220" fill="none" aria-hidden="true"><path d="M10 200 C 120 40, 220 40, 270 120 S 420 210, 510 20" stroke="#D7FF3A" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 12"/><circle cx="510" cy="20" r="7" fill="#D7FF3A"/></svg>
 </div></header>
 
 <div class="marq" aria-hidden="true"><div>
-  <span>Reels</span><span>on the beat</span><span>Editing</span><span>for musicians</span><span>Growth</span><span>made in NYC</span><span>Monthly report</span><span>no cringe</span>
-  <span>Reels</span><span>on the beat</span><span>Editing</span><span>for musicians</span><span>Growth</span><span>made in NYC</span><span>Monthly report</span><span>no cringe</span>
+  <span>Strategy</span><span>who it's for</span><span>Brand</span><span>how it looks</span><span>Content</span><span>on the beat</span><span>Growth</span><span>by the numbers</span><span>Bookings</span><span>the encore</span><span>English</span><span>and Korean</span>
+  <span>Strategy</span><span>who it's for</span><span>Brand</span><span>how it looks</span><span>Content</span><span>on the beat</span><span>Growth</span><span>by the numbers</span><span>Bookings</span><span>the encore</span><span>English</span><span>and Korean</span>
 </div></div>
 
-<section id="why"><div class="wrap">
-  <div class="eyebrow">Why Baton</div>
-  <h2>Musicians editing<br>for musicians.<span class="ko">음악을 아는 사람이 자릅니다.</span></h2>
-  <div class="why-grid">
-    <div class="card"><div class="num">01</div><h3>박자에 맞는 컷</h3><p>프레이즈가 끝나기 전에 잘리는 릴스, 이제 그만. 컷·자막·전환이 음악의 호흡을 따라갑니다.</p></div>
-    <div class="card"><div class="num">02</div><h3>뉴욕 음악가의 일상을 압니다</h3><p>연습실, 오디션, 리사이틀, 레슨, 지하철 악기 출근까지. 직접 사는 사람이 기획합니다.</p></div>
-    <div class="card"><div class="num">03</div><h3>예쁜 영상보다 숫자</h3><p>조회수·팔로워·문의 DM까지 매달 리포트로 확인합니다. 감이 아니라 데이터로 다음 곡을 고릅니다.</p></div>
+<section id="shift"><div class="wrap">
+  <div class="eyebrow">The idea</div>
+  <h2>Not just reels.<br>A <em>real business.</em></h2>
+  <p class="sub-h">Most musicians post and hope. We start from what you want the music to pay for, then build every piece of marketing around it.</p>
+  <div class="shift">
+    <div class="col from"><h3>Posting and hoping</h3><ul><li>Random practice clips</li><li>A bio that says "musician"</li><li>Likes from friends</li><li>No idea what's working</li></ul></div>
+    <div class="arrow" aria-hidden="true">→</div>
+    <div class="col to"><h3>A music business</h3><ul><li>A clear offer: lessons, gigs, recitals</li><li>A brand people remember</li><li>Content that brings the right people</li><li>Followers who become students and bookings</li></ul></div>
   </div>
 </div></section>
 
-<section id="work" style="padding-top:40px"><div class="wrap">
-  <div class="eyebrow">Work</div>
-  <h2>Now playing.<span class="ko">이런 릴스를 만듭니다</span></h2>
-  <div class="reels">
-    <div class="phone" style="--g:linear-gradient(160deg,#3a2a6b,#0d0d12 70%)"><span class="tag">Piano</span><div class="sub">연습실 3시간 vs<br><b>무대 3분</b></div><div class="meta">예시 콘셉트 · 15초</div></div>
-    <div class="phone" style="--g:linear-gradient(160deg,#ff6b3d,#5a1a0a 75%)"><span class="tag">Violin</span><div class="sub">오디션 <b>D-7</b><br>현실 브이로그</div><div class="meta">예시 콘셉트 · 24초</div></div>
-    <div class="phone" style="--g:linear-gradient(160deg,#1f8a70,#07201a 75%)"><span class="tag">Tips</span><div class="sub">뉴욕 음대생<br><b>30초 꿀팁</b></div><div class="meta">예시 콘셉트 · 30초</div></div>
-    <div class="phone" style="--g:linear-gradient(160deg,#2436ff,#0a0f45 75%)"><span class="tag">Before / After</span><div class="sub">원본 vs<br><b>Baton 편집</b></div><div class="meta">예시 콘셉트 · 20초</div></div>
-  </div>
-  <p class="note">실제 클라이언트 작업물은 허락을 받은 뒤 이 자리에 올라갑니다.</p>
-</div></section>
-
-<section id="services" style="padding-top:40px"><div class="wrap">
+<section id="services" style="padding-top:20px"><div class="wrap">
   <div class="eyebrow">Services</div>
-  <h2>The full score.<span class="ko">기획부터 리포트까지 한 번에</span></h2>
+  <h2>The full <em>score.</em></h2>
+  <p class="sub-h">One marketing plan, five movements. Take the whole piece or start with the part you need.</p>
   <div class="svc">
-    <div class="svc-row"><div class="n">i.</div><h3>Reels<small>릴스 기획·편집</small></h3><p>촬영 가이드를 먼저 드리고, 받은 영상으로 15–30초 9:16 릴스를 만듭니다. 젠지 자막, 빠른 컷, 훅 3초. 촬영본 하나로 메인·서브 두 편까지.</p></div>
-    <div class="svc-row"><div class="n">ii.</div><h3>Growth<small>계정 성장 전략</small></h3><p>프로필·하이라이트 정리, 콘텐츠 기둥(연주·일상·꿀팁) 설계, 게시 타이밍과 캡션·해시태그까지.</p></div>
-    <div class="svc-row"><div class="n">iii.</div><h3>Report<small>월말 성장 리포트</small></h3><p>매달 조회수 중앙값, 팔로워 증가, 반응 좋은 포맷을 한 장으로. 다음 달 레퍼토리는 숫자가 고릅니다.</p></div>
+    <div class="svc-row"><div class="n">i.</div><h3>Strategy<small>Your audience, your offer</small></h3><p>Who you're for, what they'll pay for, and how they find you. Lessons, gigs, recitals, teaching studios, ensembles. We write the plan before we touch a camera.</p></div>
+    <div class="svc-row"><div class="n">ii.</div><h3>Brand<small>Look, voice, profile</small></h3><p>Positioning, bio, profile and highlights, visual style, and a simple page people can book you from.</p></div>
+    <div class="svc-row"><div class="n">iii.</div><h3>Content<small>Reels, planned and cut on the beat</small></h3><p>A monthly content plan and a shooting guide you can follow with one phone. We edit 15 to 30 second reels with hooks, captions and timing that respect the music.</p></div>
+    <div class="svc-row"><div class="n">iv.</div><h3>Growth<small>Posting, collabs, numbers</small></h3><p>When to post, who to collaborate with, what to repeat. Every month you get a one-page report on what moved and what we change next.</p></div>
+    <div class="svc-row"><div class="n">v.</div><h3>Bookings<small>From followers to clients</small></h3><p>The step most marketing skips. Clear calls to action, a DM and inquiry flow, and offers that turn attention into students, gigs and paid work.</p></div>
   </div>
 </div></section>
 
-<section id="process" style="padding-top:40px"><div class="wrap">
+<section id="why" style="padding-top:20px"><div class="wrap">
+  <div class="eyebrow">Why Baton</div>
+  <h2>Musicians marketing <em>musicians.</em></h2>
+  <div class="why-grid">
+    <div class="card"><div class="num">01</div><h3>We know the stage</h3><p>Practice rooms, auditions, recitals, lessons, carrying a cello on the subway. We live the life we're marketing.</p></div>
+    <div class="card"><div class="num">02</div><h3>The music comes first</h3><p>No cuts in the middle of a phrase. Edits, captions and transitions follow the breath of the music.</p></div>
+    <div class="card"><div class="num">03</div><h3>Two languages, one plan</h3><p>We market you to English and Korean audiences at the same time: New York, Seoul, and the Korean community in between.</p></div>
+    <div class="card"><div class="num">04</div><h3>Numbers over vibes</h3><p>Views, followers, inquiries and bookings, tracked every month. We keep what works and drop what doesn't.</p></div>
+  </div>
+</div></section>
+
+<section id="work" style="padding-top:20px"><div class="wrap">
+  <div class="eyebrow">Work</div>
+  <h2>Now <em>playing.</em></h2>
+  <p class="sub-h">The kinds of campaigns we build.</p>
+  <div class="reels">
+    <div class="phone" style="--g:linear-gradient(160deg,#3a2a6b,#0d0d12 70%)"><span class="tag">Lesson studio</span><div class="sub">Open your<br><b>studio</b></div><div class="meta">Example concept · launch campaign</div></div>
+    <div class="phone" style="--g:linear-gradient(160deg,#ff6b3d,#5a1a0a 75%)"><span class="tag">Recital</span><div class="sub">Sell out<br><b>the recital</b></div><div class="meta">Example concept · 4-week promo</div></div>
+    <div class="phone" style="--g:linear-gradient(160deg,#1f8a70,#07201a 75%)"><span class="tag">Personal brand</span><div class="sub">From student<br>to <b>artist</b></div><div class="meta">Example concept · profile rebuild</div></div>
+    <div class="phone" style="--g:linear-gradient(160deg,#2436ff,#0a0f45 75%)"><span class="tag">Before / After</span><div class="sub">Raw clip vs<br><b>Baton cut</b></div><div class="meta">Example concept · 20s reel</div></div>
+  </div>
+  <p class="note">Example concepts. Real client work goes here once clients say yes.</p>
+</div></section>
+
+<section id="process" style="padding-top:20px"><div class="wrap">
   <div class="eyebrow">Process</div>
-  <h2>From prelude<br>to encore.<span class="ko">진행 순서</span></h2>
+  <h2>From prelude<br>to <em>encore.</em></h2>
   <div class="steps">
-    <div class="step"><div class="term">Prelude</div><div class="k">상담 · 계정 진단</div><p>DM으로 계정과 목표를 알려 주시면 지금 상태와 방향을 정리해 드립니다.</p></div>
-    <div class="step"><div class="term">Rehearsal</div><div class="k">촬영 가이드</div><p>폰 하나로 찍을 수 있게 구도·길이·컷 수를 미리 드립니다.</p></div>
-    <div class="step"><div class="term">Tutti</div><div class="k">편집 · 확인</div><p>편집본을 보여드리고, 수정은 한 번에 모아 반영합니다.</p></div>
-    <div class="step"><div class="term">Encore</div><div class="k">게시 · 리포트</div><p>받은 뒤 7일 안에 게시, 7일 뒤 숫자로 다음 수를 정합니다.</p></div>
+    <div class="step"><div class="term">Prelude</div><div class="k">Audit and goal</div><p>Send us your handle and one goal. We review where you are and what the business could be.</p></div>
+    <div class="step"><div class="term">Rehearsal</div><div class="k">Strategy and brand</div><p>We set the offer, the audience and the look, then hand you a shooting guide.</p></div>
+    <div class="step"><div class="term">Tutti</div><div class="k">Content and launch</div><p>We plan, edit and schedule. You approve everything before it goes live.</p></div>
+    <div class="step"><div class="term">Encore</div><div class="k">Growth and bookings</div><p>Monthly numbers, next moves, and a steady path from followers to clients.</p></div>
   </div>
 </div></section>
 
-<section id="pricing" style="padding-top:40px"><div class="wrap">
+<section id="packages" style="padding-top:20px"><div class="wrap">
   <div class="eyebrow">Packages</div>
-  <h2>Pick your tempo.<span class="ko">패키지</span></h2>
+  <h2>Pick your <em>tempo.</em></h2>
   <div class="price-grid">
-    <div class="price"><h3>Single</h3><div class="amt">1 <small>편부터</small></div><p>한 편만 먼저 맡겨 보고 싶을 때.</p><ul><li>기획 + 편집 + 자막</li><li>수정 1회</li></ul></div>
-    <div class="price feat"><h3>Monthly</h3><div class="amt">월 4편 <small>꾸준히</small></div><p>계정을 꾸준히 키우고 싶을 때.</p><ul><li>월 4편 기획·편집</li><li>게시 타이밍·캡션</li><li>월말 성장 리포트</li></ul></div>
-    <div class="price"><h3>Pilot</h3><div class="amt">상담 <small>후 결정</small></div><p>먼저 함께 해 보고, 숫자가 나오면 정식 파트너십으로.</p><ul><li>목표 지표를 함께 정함</li><li>6주 중간 점검</li></ul></div>
+    <div class="price"><h3>Launch</h3><div class="amt">One project</div><p>A recital, a new studio, an album or a season. One campaign, start to finish.</p><ul><li>Strategy and brand setup</li><li>Launch content</li><li>Results report</li></ul></div>
+    <div class="price feat"><h3>Monthly</h3><div class="amt">Ongoing</div><p>Your marketing team, every month.</p><ul><li>Monthly content plan and edits</li><li>Posting, captions, collabs</li><li>Growth and bookings report</li></ul></div>
+    <div class="price"><h3>Pilot</h3><div class="amt">Let's talk</div><p>Start small, set the numbers together, and grow into a partnership when they move.</p><ul><li>Shared goals</li><li>Six-week check-in</li></ul></div>
   </div>
-  <p class="note">가격은 계정 상태와 목표에 맞춰 DM으로 안내해 드려요. 견적 답장은 빠르게, 박자처럼.</p>
+  <p class="note">Pricing depends on your goals and where your account is today. DM us and we'll send a quote, quickly. On tempo.</p>
 </div></section>
 
-<section id="faq" style="padding-top:40px"><div class="wrap">
+<section id="faq" style="padding-top:20px"><div class="wrap">
   <div class="eyebrow">FAQ</div>
   <h2>Questions?</h2>
-  <details><summary>촬영도 해 주나요?</summary><p>기본은 직접 찍은 영상을 편집합니다. 대신 폰으로 바로 따라 할 수 있는 촬영 가이드를 드려요. 뉴욕 안 현장 촬영은 상담 때 따로 이야기해요.</p></details>
-  <details><summary>음악 저작권은 어떻게 하나요?</summary><p>본인 연주 녹음을 우선 쓰고, 다른 음원은 저작권 걱정 없는 것만 씁니다.</p></details>
-  <details><summary>제 영상을 Baton 계정에 올리나요?</summary><p>허락하신 것만 올립니다. 원본이 들어가는 전후 비교는 꼭 먼저 여쭤봐요. 콜라보 게시나 캡션 크레딧 중 편한 방식으로 연결합니다.</p></details>
-  <details><summary>피아노·바이올린만 하나요?</summary><p>성악, 관악, 작곡, 지휘까지 클래식 음악가라면 누구나. 음대생·유학생 계정도 환영합니다.</p></details>
+  <details><summary>Is this only video editing?</summary><p>No. Editing is one part. We plan the whole marketing: who you're for, what you offer, how you look, what you post, and how people book you.</p></details>
+  <details><summary>Do you film too?</summary><p>Usually you film and we edit, with a shooting guide you can follow on one phone. On-site filming in New York can be arranged.</p></details>
+  <details><summary>What about music rights?</summary><p>We use your own recordings first. Any other music is royalty-free.</p></details>
+  <details><summary>Will my videos show up on Baton's account?</summary><p>Only with your permission. Before-and-after posts that use your original footage always get your OK first.</p></details>
+  <details><summary>Do you market in Korean too?</summary><p>Yes. We plan, write and caption in English and Korean, so you can reach audiences in New York, Korea and the Korean diaspora with one strategy.</p></details>
+  <details><summary>Who do you work with?</summary><p>Classical and crossover musicians of every kind: instrumentalists, singers, composers, conductors, teachers and students.</p></details>
 </div></section>
 
 <section class="contact" id="contact"><div class="wrap">
   <div class="eyebrow">Contact</div>
-  <h2>Your cue.</h2>
-  <p>계정 주소와 목표 한 줄만 DM으로 보내 주세요. 나머지는 지휘봉 든 사람이 정리합니다.</p>
+  <h2>Your <em>cue.</em></h2>
+  <p>Send us your handle and one goal. We'll take it from there.</p>
   <a class="btn solid" href="https://instagram.com/baton.marketing" target="_blank" rel="noopener">Instagram DM @baton.marketing</a>
-  <p class="en" style="margin-top:22px">Send us your handle and one goal. We'll take it from there.</p>
 </div></section>
 
 <footer><div class="wrap"><span>© 2026 Baton · New York</span><span>Conducted by Joseph Jin</span></div></footer>
-
 </body>
 </html>
