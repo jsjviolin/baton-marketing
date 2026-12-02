@@ -8,7 +8,7 @@
 사용: python3 build.py <posts.json> <OUTDIR>
 posts.json = [{"id": "2026-12-08-1", "slides": [{"kind": "cover|text|cta", ...}]}]
 """
-import json, os, sys, subprocess, pathlib, shutil, html
+import json, os, re, sys, subprocess, pathlib, shutil, html
 from PIL import Image
 
 W, H = 1080, 1350
@@ -49,13 +49,22 @@ def e(s):  # 줄바꿈(\n)은 <br>, *강조* 는 라임색
     return "".join(f'<span class="lime">{x}</span>' if i % 2 else x for i, x in enumerate(parts))
 
 
+
+HANGUL = re.compile("[\uac00-\ud7a3]")
+
+
+def bi(s, ko_css):  # 영어가 메인: 한글 줄은 작고 흐리게
+    return "".join(f'<span style="display:block;{ko_css}">{e(l)}</span>' if HANGUL.search(l)
+                   else f'<span style="display:block">{e(l)}</span>' for l in s.split("\n"))
+
+
 def cover(s, n, t):
     bub = f'<div class="abs bubble" style="right:80px;top:200px;transform:rotate(4deg);max-width:440px">{e(s["bubble"])}</div>' if s.get("bubble") else ""
     return (LOGO + bub +
             f'<div class="abs" style="left:80px;right:80px;bottom:200px">'
             f'<div class="eb">{e(s.get("eyebrow", ""))}</div>'
             f'<div class="disp" style="font-size:{s.get("size", 150)}px;line-height:.92;margin-top:30px">{e(s["title"])}</div>'
-            f'<div style="font-size:54px;font-weight:800;margin-top:40px;line-height:1.25">{e(s.get("ko", ""))}</div></div>'
+            f'<div style="font-size:40px;font-weight:600;margin-top:40px;line-height:1.35;color:{MUTE}">{e(s.get("ko", ""))}</div></div>'
             + foot(n, t))
 
 
@@ -64,7 +73,7 @@ def text(s, n, t):
             f'<div class="abs" style="left:80px;right:80px;top:300px">'
             f'<div class="ser lime" style="font-size:150px;line-height:1">{e(s.get("num", ""))}</div>'
             f'<div style="font-size:92px;font-weight:800;line-height:1.18;margin-top:50px">{e(s["head"])}</div>'
-            f'<div style="font-size:44px;line-height:1.55;color:{MUTE};margin-top:56px;font-weight:500">{e(s.get("body", ""))}</div></div>'
+            f'<div style="font-size:44px;line-height:1.55;color:{MUTE};margin-top:56px;font-weight:500">{bi(s.get("body", ""), "font-size:36px;margin-top:14px;opacity:.85")}</div></div>'
             + foot(n, t))
 
 
@@ -73,7 +82,7 @@ def cta(s, n, t):
     return (f'<div class="abs" style="inset:0;background:{LIME};color:{BG}"></div>'
             f'<div class="abs" style="left:80px;right:80px;top:300px;color:{BG}">'
             f'<div class="disp" style="font-size:170px;line-height:.9">{e(s.get("title", "Your cue."))}</div>'
-            f'<div style="font-size:56px;font-weight:800;margin-top:50px;line-height:1.3">{html.escape(s["ko"]).replace(chr(10), "<br>")}</div>'
+            f'<div style="font-size:56px;font-weight:800;margin-top:50px;line-height:1.3">{bi(s["ko"], "font-size:38px;font-weight:600;margin-top:12px;opacity:.75")}</div>'
             f'<div style="font-size:38px;font-weight:600;margin-top:60px;display:inline-block;border:4px solid {BG};border-radius:999px;padding:20px 40px">'
             f'{html.escape(s.get("button", "DM @baton.marketing"))}</div></div>'
             f'<div class="abs" style="left:80px;right:80px;bottom:64px;display:flex;justify-content:space-between;color:{BG};font-size:26px;font-weight:700">'

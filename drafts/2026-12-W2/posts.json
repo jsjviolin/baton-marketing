@@ -5,11 +5,37 @@
     "format": "카루셀 5장",
     "title": "Launch · You play. We build the business.",
     "slides": [
-      {"kind": "cover", "eyebrow": "Now open · NYC", "title": "You play.\nWe build\nthe *business.*", "ko": "연주는 당신이,\n비즈니스는 우리가.", "bubble": "Conductor here.\nCuts land on the beat.", "size": 140},
-      {"kind": "text", "num": "01", "head": "Not just reels.\n*A real business.*", "body": "Strategy, brand, content and growth.\n릴스 몇 개가 아니라, 진짜 비즈니스를."},
-      {"kind": "text", "num": "02", "head": "From followers\nto *students & gigs.*", "body": "We plan the step most marketing skips.\n팔로워가 학생과 섭외로 이어지게."},
-      {"kind": "text", "num": "03", "head": "English *and*\n한국어.", "body": "One plan for New York, Seoul\nand everyone in between."},
-      {"kind": "cta", "title": "Your cue.", "ko": "Send your handle + one goal.\n계정 주소와 목표 한 줄, DM으로."}
+      {
+        "kind": "cover",
+        "eyebrow": "Now open · NYC",
+        "title": "You play.\nWe build\nthe *business.*",
+        "ko": "연주는 당신이,\n비즈니스는 우리가.",
+        "bubble": "Conductor here.\nCuts land on the beat.",
+        "size": 140
+      },
+      {
+        "kind": "text",
+        "num": "01",
+        "head": "Not just reels.\n*A real business.*",
+        "body": "Strategy, brand, content and growth.\n릴스 몇 개가 아니라, 진짜 비즈니스를."
+      },
+      {
+        "kind": "text",
+        "num": "02",
+        "head": "From followers\nto *students & gigs.*",
+        "body": "We plan the step most marketing skips.\n팔로워가 학생과 섭외로 이어지게."
+      },
+      {
+        "kind": "text",
+        "num": "03",
+        "head": "English *and*\n한국어.",
+        "body": "One plan for New York, Seoul\nand everyone in between."
+      },
+      {
+        "kind": "cta",
+        "title": "Your cue.",
+        "ko": "Send your handle + one goal.\n계정 주소와 목표 한 줄, DM으로."
+      }
     ],
     "caption": "You play. We build the business.\n\nBaton is marketing for musicians: strategy, brand, content and growth, built around what you want your music to pay for. Lessons, gigs, recitals, your own studio. In English and Korean.\n\nSend us your handle and one goal. We'll take it from there.\n\n연주는 당신이, 비즈니스는 우리가.\n음악가를 위한 전략·브랜드·콘텐츠·성장 마케팅. 영어권과 한국어권에 함께. 계정 주소와 목표 한 줄을 DM으로 보내 주세요.\n\n#musicbusiness #musicianmarketing #nycmusician #classicalmusician #musiciansofinstagram #음악가마케팅 #뉴욕음악가 #클래식음악"
   },
@@ -19,11 +45,36 @@
     "format": "카루셀 5장",
     "title": "Tip · Your first 3 seconds",
     "slides": [
-      {"kind": "cover", "eyebrow": "Reels tip 01", "title": "First\n*3 seconds.*", "ko": "연주 릴스,\n첫 3초에 다 갈립니다", "size": 170},
-      {"kind": "text", "num": "01", "head": "Open on the\n*hardest bar.*", "body": "Skip the intro. Scrolling won't wait.\n도입부 말고 클라이맥스로 여세요."},
-      {"kind": "text", "num": "02", "head": "Ask a question\n*on screen.*", "body": "\"How many hours for this passage?\"\n자막 한 줄 질문이 끝까지 보게 합니다."},
-      {"kind": "text", "num": "03", "head": "Face and hands,\n*one frame.*", "body": "Shoot 9:16. Cropped landscape loses your hands.\n9:16 세로, 표정과 손을 한 화면에."},
-      {"kind": "cta", "title": "Save it.", "ko": "Save this before your next take.\n다음 촬영 전에 저장해 두세요."}
+      {
+        "kind": "cover",
+        "eyebrow": "Reels tip 01",
+        "title": "First\n*3 seconds.*",
+        "ko": "연주 릴스,\n첫 3초에 다 갈립니다",
+        "size": 170
+      },
+      {
+        "kind": "text",
+        "num": "01",
+        "head": "Open on the\n*hardest bar.*",
+        "body": "Skip the intro. Scrolling won't wait.\n도입부 말고 클라이맥스로 여세요."
+      },
+      {
+        "kind": "text",
+        "num": "02",
+        "head": "Ask a question\n*on screen.*",
+        "body": "\"How many hours for this passage?\"\n자막 한 줄 질문이 끝까지 보게 합니다."
+      },
+      {
+        "kind": "text",
+        "num": "03",
+        "head": "Face and hands,\n*one frame.*",
+        "body": "Shoot 9:16.\nLandscape crops cut off your hands.\n9:16 세로, 표정과 손을 한 화면에."
+      },
+      {
+        "kind": "cta",
+        "title": "Save it.",
+        "ko": "Save this before your next take.\n다음 촬영 전에 저장해 두세요."
+      }
     ],
     "caption": "Your first 3 seconds decide everything.\n\n1. Open on the hardest bar, not the intro\n2. Ask a question on screen\n3. Face and hands in one 9:16 frame\n\nSave this before your next practice take.\n\n연주 릴스, 첫 3초에 다 갈립니다.\n1. 도입부 말고 제일 어려운 마디부터\n2. 자막 한 줄로 질문 던지기\n3. 표정과 손을 9:16 한 화면에\n\n#reelstips #practicevideo #pianist #violinist #musiciansofinstagram #릴스꿀팁 #연주영상"
   },
@@ -33,11 +84,37 @@
     "format": "카루셀 5장",
     "title": "Services · The full score",
     "slides": [
-      {"kind": "cover", "eyebrow": "Services", "title": "The full\n*score.*", "ko": "하나의 마케팅,\n다섯 악장.", "bubble": "We turn the\npages for you.", "size": 170},
-      {"kind": "text", "num": "i–ii.", "head": "Strategy · Brand\n*who it's for, how it looks*", "body": "Your audience, your offer, your look.\n대상·상품·보이는 모습부터 정합니다."},
-      {"kind": "text", "num": "iii.", "head": "Content\n*cut on the beat*", "body": "Monthly plan, shooting guide, edited reels.\n월간 계획, 촬영 가이드, 박자에 맞춘 편집."},
-      {"kind": "text", "num": "iv–v.", "head": "Growth · Bookings\n*from views to clients*", "body": "Monthly numbers and an inquiry flow that books.\n숫자로 키우고, 문의가 섭외로 이어지게."},
-      {"kind": "cta", "title": "Your cue.", "ko": "Start with an account check-up.\nDM으로 계정 진단부터."}
+      {
+        "kind": "cover",
+        "eyebrow": "Services",
+        "title": "The full\n*score.*",
+        "ko": "하나의 마케팅,\n다섯 악장.",
+        "bubble": "We turn the\npages for you.",
+        "size": 170
+      },
+      {
+        "kind": "text",
+        "num": "i–ii.",
+        "head": "Strategy · Brand\n*audience and look*",
+        "body": "Your audience, your offer, your look.\n대상·상품·보이는 모습부터 정합니다."
+      },
+      {
+        "kind": "text",
+        "num": "iii.",
+        "head": "Content\n*cut on the beat*",
+        "body": "Monthly plan, shooting guide, edited reels.\n월간 계획, 촬영 가이드, 박자에 맞춘 편집."
+      },
+      {
+        "kind": "text",
+        "num": "iv–v.",
+        "head": "Growth · Bookings\n*from views to clients*",
+        "body": "Monthly numbers, and inquiries\nthat turn into bookings.\n숫자로 키우고, 문의가 섭외로 이어지게."
+      },
+      {
+        "kind": "cta",
+        "title": "Your cue.",
+        "ko": "Start with an account check-up.\nDM으로 계정 진단부터."
+      }
     ],
     "caption": "The full score: one marketing plan, five movements.\n\ni. Strategy: your audience and your offer\nii. Brand: look, voice, profile\niii. Content: reels planned and cut on the beat\niv. Growth: posting, collabs, monthly numbers\nv. Bookings: from followers to students and gigs\n\nIn English and Korean. DM us to start.\n\n하나의 마케팅, 다섯 악장. 전략·브랜드·콘텐츠·성장·섭외까지, 영어와 한국어로. 상담은 DM으로.\n\n#musicbusiness #musicianmarketing #nycmusician #음악가마케팅 #뉴욕음악가"
   }
