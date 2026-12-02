@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2026-12-07-1",
+    "when": "12/7(월) 20:00",
+    "format": "카루셀 4장",
+    "title": "런칭 · You play. We take the baton.",
+    "slides": [
+      {"kind": "cover", "eyebrow": "Now open · NYC", "title": "You play.\nWe take\nthe *baton.*", "ko": "연주는 당신이,\n그다음은 우리가.", "bubble": "지휘봉 들고\n편집합니다"},
+      {"kind": "text", "num": "01", "head": "뉴욕 음악가 전문\n*릴스 기획·편집*", "body": "연습실, 오디션, 리사이틀, 레슨.\n찍기만 하세요. 자르는 건 우리가."},
+      {"kind": "text", "num": "02", "head": "편집점은 전부\n*박자 위에*", "body": "프레이즈 중간에 끊기는 릴스, 이제 그만.\n지휘자가 음악의 호흡대로 자릅니다."},
+      {"kind": "cta", "title": "Your cue.", "ko": "계정 주소 + 목표 한 줄\nDM으로 보내 주세요."}
+    ],
+    "caption": "연주는 당신이, 그다음은 우리가.\n\nBaton은 뉴욕 음악가 전문 릴스 기획·편집 & 계정 성장 마케팅입니다. 지휘자가 직접 기획하고, 박자에 맞춰 자릅니다. (프레이즈 중간에서 자르면 저희가 먼저 못 참아요)\n\n계정 주소와 목표 한 줄만 DM으로 보내 주세요.\n\n#뉴욕음대생 #뉴욕유학 #음악가브랜딩 #릴스편집 #클래식음악 #musiciansofinstagram #classicalmusician #nycmusician"
+  },
+  {
+    "id": "2026-12-09-1",
+    "when": "12/9(수) 13:00",
+    "format": "카루셀 5장",
+    "title": "꿀팁 · 연주 릴스 첫 3초 공식",
+    "slides": [
+      {"kind": "cover", "eyebrow": "Reels tip 01", "title": "First\n*3 seconds.*", "ko": "연주 릴스,\n첫 3초에 다 갈립니다", "size": 170},
+      {"kind": "text", "num": "01", "head": "제일 어려운 마디부터", "body": "도입부 말고 클라이맥스로 여세요.\n스크롤은 서주를 기다려 주지 않아요."},
+      {"kind": "text", "num": "02", "head": "자막 한 줄로 질문", "body": "\"이 패시지 몇 번 연습했을까?\"\n답이 궁금하면 끝까지 봅니다."},
+      {"kind": "text", "num": "03", "head": "얼굴 + 손, 한 화면에", "body": "9:16 세로, 악기와 표정이 같이 보이게.\n가로 영상 자르면 손이 사라져요."},
+      {"kind": "cta", "title": "Save it.", "ko": "다음 연습 영상 찍기 전에\n저장해 두세요."}
+    ],
+    "caption": "연주 릴스, 첫 3초에 다 갈립니다.\n\n1. 도입부 말고 제일 어려운 마디부터\n2. 자막 한 줄로 질문 던지기\n3. 얼굴과 손을 한 화면에 (9:16 세로)\n\n다음 연습 영상 찍기 전에 저장해 두세요. 편집은 Baton에 맡기셔도 되고요.\n\n#릴스꿀팁 #연주영상 #뉴욕음대생 #피아니스트 #바이올리니스트 #musiciansofinstagram #practicevideo"
+  },
+  {
+    "id": "2026-12-11-1",
+    "when": "12/11(금) 20:00",
+    "format": "카루셀 4장",
+    "title": "서비스 · The full score",
+    "slides": [
+      {"kind": "cover", "eyebrow": "Services", "title": "The full\n*score.*", "ko": "기획부터 리포트까지,\n한 번에.", "bubble": "악보는 저희가\n넘겨 드려요", "size": 170},
+      {"kind": "text", "num": "i.", "head": "Reels\n*릴스 기획·편집*", "body": "촬영 가이드 먼저, 15–30초 9:16 편집.\n촬영본 하나로 메인·서브 두 편까지."},
+      {"kind": "text", "num": "ii.", "head": "Growth · Report\n*성장 전략 + 월말 리포트*", "body": "프로필 정리, 게시 타이밍, 캡션.\n매달 숫자로 다음 레퍼토리를 정합니다."},
+      {"kind": "cta", "title": "Your cue.", "ko": "상담은 DM으로.\n계정 진단부터 해 드려요."}
+    ],
+    "caption": "The full score. 기획부터 리포트까지 한 번에.\n\ni. 릴스 기획·편집: 촬영 가이드 → 15–30초 9:16 편집\nii. 계정 성장 전략: 프로필, 게시 타이밍, 캡션\niii. 월말 성장 리포트: 숫자로 다음 달 레퍼토리 결정\n\n상담은 DM으로. 계정 진단부터 해 드려요.\n\n#음악가마케팅 #릴스편집 #뉴욕음악가 #클래식음악 #musicianmarketing #nycmusician"
+  }
+]

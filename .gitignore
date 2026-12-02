@@ -1,0 +1,4 @@
+template/out/
+template/html/
+__pycache__/
+drafts/*/preview/
