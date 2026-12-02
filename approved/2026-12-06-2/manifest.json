@@ -1,0 +1,37 @@
+{
+ "id": "2026-12-06-2",
+ "account": "baton.marketing",
+ "post_at": "2026-12-06T20:00:00-05:00",
+ "action": "create_carousel_post",
+ "dispatch": true,
+ "media": [
+  {
+   "path": "approved/2026-12-06-2/2026-12-06-2-1.jpg",
+   "type": "image",
+   "sha256": "73b4af89a5698d9c250d3a7b35decfb24e45c03b8d3d19adde3fc7da299be635"
+  },
+  {
+   "path": "approved/2026-12-06-2/2026-12-06-2-2.jpg",
+   "type": "image",
+   "sha256": "df59aaef23b803cae4f03d49f28d92eae5c36ae90413b9e0556c31309f4e3bab"
+  },
+  {
+   "path": "approved/2026-12-06-2/2026-12-06-2-3.jpg",
+   "type": "image",
+   "sha256": "b392a6f4fbb1ffc7c060aba06a2beac397b5f6de7ad642bcd17173d9ed8c1b9e"
+  },
+  {
+   "path": "approved/2026-12-06-2/2026-12-06-2-4.jpg",
+   "type": "image",
+   "sha256": "d46713ea236b9c85f2b2448c4ae737f2d0fd1ffc4cb336eca98b62914098a10d"
+  },
+  {
+   "path": "approved/2026-12-06-2/2026-12-06-2-5.jpg",
+   "type": "image",
+   "sha256": "4faa23b1ac253142cb94d0759bd76702d734f1b27658389e0ad8d05c9256427e"
+  }
+ ],
+ "caption_file": "approved/2026-12-06-2/caption.txt",
+ "caption_sha256": "417c590ad18edd550e1faf0bd2024aaa2a8cfbc339870a4e56be8c30d763cbc7",
+ "approval": "2026-12-02 진요셉 채팅 승인: '음악인+음악 단체' 방향 수정·검수 후 승인"
+}
