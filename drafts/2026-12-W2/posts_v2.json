@@ -1,0 +1,44 @@
+[
+  {
+    "id": "2026-12-08-1",
+    "when": "12/8(화) 13:00",
+    "format": "카루셀 5장",
+    "title": "Tip · Your bio in 3 lines",
+    "slides": [
+      {"kind": "cover", "eyebrow": "Profile tip 01", "title": "Your bio,\n*3 lines.*", "ko": "프로필 소개,\n세 줄이면 됩니다", "size": 170},
+      {"kind": "text", "num": "01", "head": "Line 1:\n*who you are.*", "body": "Instrument + city. \"Violinist · NYC\"\n악기와 도시, 한 줄로."},
+      {"kind": "text", "num": "02", "head": "Line 2:\n*what you offer.*", "body": "Lessons, gigs, recitals.\nLead with the one you want more of.\n원하는 일 하나를 먼저."},
+      {"kind": "text", "num": "03", "head": "Line 3:\n*how to book.*", "body": "\"DM for lessons\" beats a blank link.\n문의 방법을 분명하게."},
+      {"kind": "cta", "title": "Fix it tonight.", "ko": "Rewrite your bio in 3 lines.\n오늘 밤 세 줄로 고쳐 보세요."}
+    ],
+    "caption": "Your bio has one job: tell people who you are and how to book you.\n\n1. Who you are: instrument + city\n2. What you offer: lead with the work you want more of\n3. How to book: \"DM for lessons\" beats a blank link\n\nSave this and rewrite yours tonight.\n\n프로필 소개는 세 줄이면 됩니다.\n1. 악기와 도시\n2. 제일 늘리고 싶은 일 하나\n3. 문의 방법\n\n#musicianmarketing #instagramtips #musiciansofinstagram #nycmusician #음악가마케팅 #인스타꿀팁"
+  },
+  {
+    "id": "2026-12-10-1",
+    "when": "12/10(목) 20:00",
+    "format": "카루셀 5장",
+    "title": "Org tip · Concert promo in 4 weeks",
+    "slides": [
+      {"kind": "cover", "eyebrow": "For ensembles & churches", "title": "Concert promo,\n*4 weeks.*", "ko": "음악회 홍보,\n4주 계획", "size": 140},
+      {"kind": "text", "num": "01", "head": "4 weeks out:\n*announce.*", "body": "Poster, date, venue. One clear post.\n포스터·날짜·장소를 한 장에."},
+      {"kind": "text", "num": "02", "head": "2–3 weeks:\n*faces & rehearsals.*", "body": "Introduce performers.\nPost short rehearsal clips.\n연주자 소개와 리허설 짧은 영상."},
+      {"kind": "text", "num": "03", "head": "Final week:\n*countdown.*", "body": "A story every day.\nThen a thank-you post within 48 hours.\n매일 스토리, 공연 뒤 48시간 안에 감사 게시물."},
+      {"kind": "cta", "title": "Your season, planned.", "ko": "Planning a concert? DM us.\n음악회를 준비 중이라면 DM으로."}
+    ],
+    "caption": "A concert needs more than one poster post.\n\nWeek 4: announce. Poster, date, venue\nWeeks 2–3: introduce performers, share rehearsal clips\nFinal week: a story every day\nAfter: a thank-you post within 48 hours\n\nPlanning a concert this season? DM us.\n\n음악회 홍보, 포스터 한 장으로 끝내지 마세요.\n4주 전 공지, 2~3주 전 연주자 소개와 리허설 영상, 마지막 주 매일 스토리, 공연 뒤 48시간 안에 감사 게시물.\n음악회를 준비 중이라면 DM으로 문의해 주세요.\n\n#concertpromotion #ensemble #churchmusic #musicbusiness #음악회홍보 #교회음악"
+  },
+  {
+    "id": "2026-12-12-1",
+    "when": "12/12(토) 10:00",
+    "format": "카루셀 5장",
+    "title": "Behind · Heard in the green room",
+    "slides": [
+      {"kind": "cover", "eyebrow": "Behind the baton", "title": "Heard in\nthe *green room.*", "ko": "대기실에서\n자주 듣는 말", "bubble": "Conductor here.\nWe hear you.", "size": 140},
+      {"kind": "text", "num": "01", "head": "\"My practice is\n*too messy to post.*\"", "body": "Messy is the content.\nPeople love the process.\n그 과정이 바로 콘텐츠입니다."},
+      {"kind": "text", "num": "02", "head": "\"I don't have\n*time to edit.*\"", "body": "That's literally our job.\n편집은 저희가 합니다."},
+      {"kind": "text", "num": "03", "head": "\"I'll post\n*after the concert.*\"", "body": "Post before, so people actually come.\n공연 전에 올려야 사람이 옵니다."},
+      {"kind": "cta", "title": "Your turn.", "ko": "Drop your excuse in the comments.\n댓글에 당신의 핑계를 남겨 주세요."}
+    ],
+    "caption": "Three things we hear backstage, and what we say back.\n\n\"My practice is too messy to post.\" Messy is the content.\n\"I don't have time to edit.\" That's our job.\n\"I'll post after the concert.\" Post before, so people come.\n\nWhat's yours? Tell us in the comments.\n\n대기실에서 자주 듣는 말 세 가지.\n\"연습이 너무 엉망이라서요\" 그 과정이 콘텐츠입니다.\n\"편집할 시간이 없어요\" 그건 저희 일입니다.\n\"공연 끝나고 올릴게요\" 공연 전에 올려야 사람이 옵니다.\n\n#musicianlife #musicianmarketing #musiciansofinstagram #classicalmusician #음악가 #음악가마케팅"
+  }
+]
