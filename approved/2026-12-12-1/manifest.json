@@ -1,0 +1,37 @@
+{
+  "id": "2026-12-12-1",
+  "account": "baton.marketing",
+  "post_at": "2026-12-12T10:00:00-05:00",
+  "action": "create_carousel_post",
+  "dispatch": true,
+  "media": [
+    {
+      "path": "approved/2026-12-12-1/2026-12-12-1-1.jpg",
+      "type": "image",
+      "sha256": "7fbda5d14649ae7239e45d857c843635d9918940eaa8591630f297d265a4a710"
+    },
+    {
+      "path": "approved/2026-12-12-1/2026-12-12-1-2.jpg",
+      "type": "image",
+      "sha256": "55dd1eae876e07d8fb284ab4f466f336ef5a60c4f1c5b258baa240f7bc800dca"
+    },
+    {
+      "path": "approved/2026-12-12-1/2026-12-12-1-3.jpg",
+      "type": "image",
+      "sha256": "b9c5603238fc3f5bf0b7356ff7469276f119cea16bd25887bd41435905f2413f"
+    },
+    {
+      "path": "approved/2026-12-12-1/2026-12-12-1-4.jpg",
+      "type": "image",
+      "sha256": "6fd8a05495a77ae49970e210316e8e5b75abaf40877f006b1483926d08d2ab5d"
+    },
+    {
+      "path": "approved/2026-12-12-1/2026-12-12-1-5.jpg",
+      "type": "image",
+      "sha256": "5eabac33a42fc2b73c06d0993444e6f553a9af6b10e96fa18992eea437ec5e15"
+    }
+  ],
+  "caption_file": "approved/2026-12-12-1/caption.txt",
+  "caption_sha256": "6d7dd5fe02a75a7f3b5a1fb15f0ebc16c7fcb36e15e36edae20b29b44599b03d",
+  "approval": "자동 게시 규칙(2026-12-09 진요셉 채팅 '인스타그램 자동 게시해') · 별도 검수 에이전트 통과(12-10-1 캡션·12-12-1 5장 지적 사항 수정 후) · 가격·후원·타 단체 이름 없음"
+}
